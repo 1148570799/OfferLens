@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offerlens"
+version = "0.1.0"
+description = "RAG and Tool Calling powered job analysis and resume optimization agent"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "langchain==1.2.12",
+    "langchain-core==1.2.18",
+    "langchain-deepseek==1.0.1",
+    "langgraph==1.1.2",
+    "python-dotenv==1.2.1",
+    "pydantic==2.12.5",
+    "streamlit>=1.49,<2.0",
+    "scikit-learn>=1.7,<2.0",
+    "pypdf>=6.0,<7.0",
+    "python-docx>=1.2,<2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.0,<10.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,15 @@
+张同学｜计算机科学与技术｜2027 届本科
+
+技术能力
+- 熟悉 Python、SQL、Git、Linux，能够使用 FastAPI 开发 REST API。
+- 掌握 LangChain、RAG 与大语言模型应用开发，了解 Docker。
+- 熟悉 MySQL、Redis，使用 pytest 编写基础单元测试。
+
+项目经历：课程知识库问答系统
+- 面向课程资料检索场景，使用 LangChain 搭建文档加载、文本切分、向量检索与答案生成链路。
+- 使用 FastAPI 封装问答接口，通过来源引用展示检索依据，减少无法核实的回答。
+- 使用 Docker 管理运行环境，编写 pytest 测试覆盖文档解析和检索模块。
+
+项目经历：校园活动报名平台
+- 使用 Python、FastAPI 与 MySQL 开发活动查询和报名接口。
+- 使用 Redis 缓存热门活动信息，并通过日志定位接口异常。
